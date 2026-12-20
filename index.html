@@ -3,14 +3,35 @@
 <head>
 <meta charset="utf-8">
 <title>QUICKFITR</title>
-<meta name="claude:search" content="QUICKFITR is a fashion discovery app prototype. Scroll a full-screen outfit feed that learns your taste, swipe left to shop each piece, search looks by the clothes you pick, keep a digital wardrobe and generate outfits from it. Dark metallic interface with electric blue accents, like TikTok meets Pinterest for clothes. Sample brands, creators and prices.">
+<meta name="claude:search" content="QUICKFITR is a fashion discovery app. It opens with a chrome logo animation, then a full-screen outfit feed that learns your taste; swipe left to shop each piece, search looks by the clothes you pick, keep a digital wardrobe, and try clothes on a 3D avatar built from your measurements or photos. Dark polished-chrome interface, like TikTok meets Pinterest for clothes. Sample brands, creators and prices.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#050608">
 <link rel="preconnect" href="https://fonts.gstatic.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&display=swap">
-<style>html,body{color:#f4f6f9;background:#050608;height:100%;margin:0}#boot{letter-spacing:.06em;place-items:center;height:100%;font:800 22px Manrope,system-ui,sans-serif;display:grid}</style>
+<style>html,body{color:#f4f6f9;background:#050608;height:100%;margin:0}#splash{z-index:100;background:radial-gradient(70% 55% at 50% 46%,#1b2330 0,#0a0d12 58%,#050608 100%);place-items:center;transition:opacity .7s cubic-bezier(.4,0,.2,1),visibility 0s .7s;display:grid;position:fixed;inset:0;overflow:hidden}#splash:before{content:"";opacity:.9;background:conic-gradient(#8ccfff00,#8ccfff14,#ffffff10,#8ccfff00 30% 60%,#b5dfff12,#8ccfff00);width:140vmax;height:140vmax;animation:9s linear infinite qf-turn;position:absolute;top:46%;left:50%;translate:-50% -50%}#splash .qf{justify-items:center;gap:22px;transition:transform .8s cubic-bezier(.5,0,.2,1),filter .8s,opacity .6s;display:grid;position:relative}#splash svg{filter:drop-shadow(0 10px 30px #000)drop-shadow(0 0 22px #b5dfff38);width:min(26vw,118px);height:auto;overflow:visible}#splash .ring{fill:none;stroke:url(#qf-chrome);stroke-width:7px;stroke-linecap:round;stroke-dasharray:240;stroke-dashoffset:240px;animation:1.05s cubic-bezier(.6,0,.2,1) .15s forwards qf-draw}#splash .tail{fill:none;stroke:url(#qf-chrome);stroke-width:7px;stroke-linecap:round;stroke-dasharray:40;stroke-dashoffset:40px;animation:.4s cubic-bezier(.3,0,.2,1) 1s forwards qf-draw}#splash .core{fill:url(#qf-core);opacity:0;transform-origin:50px 50px;animation:.6s cubic-bezier(.2,1.6,.4,1) 1.05s forwards qf-pop}#splash .glint{fill:#fff;opacity:0;animation:1s ease-out 1.35s forwards qf-glint}#splash .word{letter-spacing:.08em;gap:.06em;font:800 clamp(24px,7vw,34px)/1 Manrope,system-ui,sans-serif;display:flex}#splash .word span{opacity:0;filter:blur(6px);background:linear-gradient(176deg,#fff 18%,#d2deea 42%,#5f6e80 50%,#cfdbe7 58%,#fff 72%,#9fb0c2);color:#0000;-webkit-background-clip:text;background-clip:text;animation:.55s cubic-bezier(.2,.8,.2,1) forwards qf-rise;display:inline-block;transform:translateY(14px)}#splash .sweep{filter:blur(.5px);opacity:0;background:linear-gradient(90deg,#fff0,#b5dfff 40%,#fff 50%,#b5dfff 60%,#fff0);height:3px;animation:1.2s cubic-bezier(.5,0,.2,1) 1.5s forwards qf-line;position:absolute;inset:calc(50% + 4px) -20% auto;transform:scaleX(0)}#splash .tag{letter-spacing:.02em;color:#8f9aaa;opacity:0;font:500 13px/1 Manrope,system-ui,sans-serif;animation:.6s 1.9s forwards qf-fade}#splash.out{opacity:0;visibility:hidden}#splash.out .qf{filter:blur(8px);opacity:0;transform:scale(1.18)}@keyframes qf-draw{to{stroke-dashoffset:0}}@keyframes qf-pop{0%{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}@keyframes qf-glint{0%{opacity:0;transform:translate(-30px)}40%{opacity:.9}to{opacity:0;transform:translate(36px)}}@keyframes qf-rise{to{opacity:1;filter:none;transform:none}}@keyframes qf-line{0%{opacity:0;transform:scaleX(0)}40%{opacity:1;transform:scaleX(1)}to{opacity:0;transform:scaleX(1)}}@keyframes qf-fade{to{opacity:1}}@keyframes qf-turn{to{rotate:360deg}}@media (prefers-reduced-motion:reduce){#splash *,#splash:before{animation-duration:.01ms!important;animation-delay:0s!important}#splash .qf{transition:none}}</style>
   <script type="module" src="./app/main.js"></script>
   <link rel="stylesheet" href="./app/style.css">
 </head>
-<body><div id="root"><div id="boot">QUICKFITR</div></div></body>
+<body>
+<div id="splash" role="img" aria-label="QUICKFITR">
+  <div class="qf">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <linearGradient id="qf-chrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfdff"/><stop offset=".38" stop-color="#c3cfdc"/><stop offset=".5" stop-color="#5d6b7c"/><stop offset=".58" stop-color="#aebccb"/><stop offset=".85" stop-color="#f3f7fb"/><stop offset="1" stop-color="#9fb0c2"/></linearGradient>
+        <radialGradient id="qf-core" cx=".38" cy=".3" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#d6e2ee"/><stop offset=".7" stop-color="#7d8ea2"/><stop offset="1" stop-color="#c9d5e1"/></radialGradient>
+        <clipPath id="qf-clip"><circle cx="50" cy="50" r="38"/></clipPath>
+      </defs>
+      <circle class="ring" cx="50" cy="50" r="38" transform="rotate(-50 50 50)"/>
+      <path class="tail" d="M66 66 L84 84"/>
+      <circle class="core" cx="50" cy="50" r="11"/>
+      <g clip-path="url(#qf-clip)"><rect class="glint" x="28" y="10" width="7" height="80" transform="rotate(20 50 50)"/></g>
+    </svg>
+    <div class="word" aria-hidden="true"><span style="animation-delay:.55s">Q</span><span style="animation-delay:.6s">U</span><span style="animation-delay:.65s">I</span><span style="animation-delay:.7s">C</span><span style="animation-delay:.75s">K</span><span style="animation-delay:.8s">F</span><span style="animation-delay:.85s">I</span><span style="animation-delay:.9s">T</span><span style="animation-delay:.95s">R</span></div>
+    <div class="tag">Discover your style. Wear your identity.</div>
+  </div>
+  <div class="sweep"></div>
+</div>
+<div id="root"></div>
+<script>setTimeout(function(){var s=document.getElementById('splash');if(s){s.classList.add('out');setTimeout(function(){s.remove()},800)}},9000)</script>
+</body>
 </html>
