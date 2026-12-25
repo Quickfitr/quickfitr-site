@@ -1,0 +1,17 @@
+{
+ "id": "/admin/",
+ "name": "Quickfitr Control Center",
+ "short_name": "Control Center",
+ "description": "Admin-Dashboard von QUICKFITR.",
+ "lang": "de-CH",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#06080b",
+ "theme_color": "#06080b",
+ "icons": [
+  { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+  { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+  { "src": "./icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ]
+}

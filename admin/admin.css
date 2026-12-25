@@ -134,3 +134,4 @@ dialog h2{font-size:19px;margin-bottom:14px}
 .rep{display:flex;gap:18px;align-items:flex-start}.rep>img{width:150px;border-radius:8px;flex:none}.rep>div{flex:1;min-width:0}.rep blockquote{margin:0 0 6px;padding:2px 0 2px 14px;border-left:3px solid var(--line2);white-space:pre-wrap;overflow-wrap:anywhere}
 .who2{display:block;border:0;background:none;color:inherit;font:inherit;text-align:left;padding:8px 0;cursor:pointer}.who2:hover b{text-decoration:underline}
 @media(max-width:560px){.rep{flex-direction:column}}
+.btn[hidden]{display:none}
