@@ -1,0 +1,10 @@
+# Security headers for Cloudflare Pages. GitHub Pages ignores this file.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(self), microphone=(), geolocation=(), payment=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://khemybcsirzejyschnjd.supabase.co https://*.googleusercontent.com; media-src 'self' blob:; connect-src 'self' data: blob: https://khemybcsirzejyschnjd.supabase.co wss://khemybcsirzejyschnjd.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+/app/*
+  Cache-Control: public, max-age=0, must-revalidate
