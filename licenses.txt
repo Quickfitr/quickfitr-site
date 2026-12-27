@@ -3,7 +3,7 @@ QUICKFITR uses the open source software, models and fonts below.
 ========================================================================
 
 @tensorflow/tfjs-backend-cpu 4.22.0
-@tensorflow/tfjs-backend-webgl 4.22.0
+@tensorflow/tfjs-backend-wasm 4.22.0
 @tensorflow/tfjs-converter 4.22.0
 @tensorflow/tfjs-core 4.22.0
 EfficientNet-Lite0, Copyright Ross Wightman and Google LLC (trained further by QUICKFITR on the CC0 clothing dataset by Alexey Grigorev and contributors)
