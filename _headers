@@ -1,4 +1,4 @@
-# Security headers for Cloudflare Pages. GitHub Pages ignores this file.
+# Security headers for Cloudflare Pages.
 /*
   Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
