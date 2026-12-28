@@ -9,6 +9,7 @@ QUICKFITR uses the open source software, models and fonts below.
 EfficientNet-Lite0, Copyright Ross Wightman and Google LLC (trained further by QUICKFITR on the CC0 clothing dataset by Alexey Grigorev and contributors)
 MediaPipe Selfie Segmentation, Copyright Google LLC (converted by PINTO0309 and Vladimir Mandic)
 MoveNet SinglePose Lightning, Copyright Google LLC (converted by Vladimir Mandic)
+U2-Net (small version), Copyright Xuebin Qin and contributors (converted by QUICKFITR)
 
 Apache License
                            Version 2.0, January 2004
