@@ -8,7 +8,6 @@ QUICKFITR uses the open source software, models and fonts below.
 @tensorflow/tfjs-core 4.22.0
 Anny body model, Copyright NAVER Corp. (reduced and changed by QUICKFITR; built on MakeHuman assets, released under CC0)
 EfficientNet-Lite0, Copyright Ross Wightman and Google LLC (trained further by QUICKFITR on the CC0 clothing dataset by Alexey Grigorev and contributors)
-MediaPipe Face Mesh, Copyright Google LLC (converted by QUICKFITR)
 MediaPipe Selfie Segmentation, Copyright Google LLC (converted by PINTO0309 and Vladimir Mandic)
 MoveNet SinglePose Lightning, Copyright Google LLC (converted by Vladimir Mandic)
 U2-Net (small version), Copyright Xuebin Qin and contributors (converted by QUICKFITR)
@@ -841,6 +840,12 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+========================================================================
+
+Vitruvian character for CharMorph, by Upliner and contributors: figure and hairstyles of the avatar (fitted, reduced and extended by QUICKFITR)
+
+CC0 1.0 Universal (public domain dedication): https://creativecommons.org/publicdomain/zero/1.0/
 
 ========================================================================
 

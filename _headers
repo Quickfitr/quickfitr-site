@@ -4,7 +4,7 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(self), microphone=(), geolocation=(), payment=()
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
   Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://khemybcsirzejyschnjd.supabase.co https://*.googleusercontent.com; media-src 'self' blob:; connect-src 'self' data: blob: https://khemybcsirzejyschnjd.supabase.co wss://khemybcsirzejyschnjd.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
 # 'wasm-unsafe-eval' allows WebAssembly (photo recognition on the device), not eval()
 /app/*
